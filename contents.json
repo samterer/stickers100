@@ -3341,6 +3341,147 @@
           ]
         }
       ]
+    },
+    {
+      "identifier": "29",
+      "name": "Text",
+      "publisher": "Native Fonts",
+      "tray_image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_pack": true,
+      "stickers": [
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/1.webp",
+          "emojis": [
+            "👋"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/2.webp",
+          "emojis": [
+            "🙏"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/3.webp",
+          "emojis": [
+            "🏃"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/4.webp",
+          "emojis": [
+            "🎉"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/5.webp",
+          "emojis": [
+            "🙅"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/6.webp",
+          "emojis": [
+            "❤️"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/7.webp",
+          "emojis": [
+            "😋"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/8.webp",
+          "emojis": [
+            "🌀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/9.webp",
+          "emojis": [
+            "😎"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/10.webp",
+          "emojis": [
+            "😮"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/11.webp",
+          "emojis": [
+            "🙈"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/12.webp",
+          "emojis": [
+            "👋"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/13.webp",
+          "emojis": [
+            "🤩"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/14.webp",
+          "emojis": [
+            "☀️"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/15.webp",
+          "emojis": [
+            "🦒"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/16.webp",
+          "emojis": [
+            "🥳"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/17.webp",
+          "emojis": [
+            "👀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/18.webp",
+          "emojis": [
+            "😵"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/19.webp",
+          "emojis": [
+            "✅"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/20.webp",
+          "emojis": [
+            "😂"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/samterer/stickers100/main/29/21.webp",
+          "emojis": [
+            "🏆"
+          ]
+        }
+      ]
     }
   ]
 }
